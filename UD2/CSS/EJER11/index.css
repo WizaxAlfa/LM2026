@@ -1,0 +1,49 @@
+body{
+    color: blue;
+    font-size: 12pt;
+    font-family: arial;
+    line-height: 200%;
+}
+p{
+    width: 400px;
+    text-align: justify;
+    word-spacing: 4px;
+    text-indent: 20px;
+}
+h1{
+    color: red;
+    font-size: 150%;
+    font-family: verdana;
+    width: 800px;
+}
+h2{
+    color: green;
+    font-size: 125%;
+    font-family: garamond;
+    font-style: italic;
+}
+strong{
+    font-style: normal;
+    text-transform: uppercase;
+}
+em{
+    font-style: normal;
+    text-decoration: underline;
+}
+a{
+    color: maroon;
+    
+}
+a:visited{
+    color: fuchsia;
+}
+a:hover{
+    color: lawngreen;
+}
+a:active{
+    color: yellow;
+}
+.eliminado{
+    text-decoration: underline;
+    color: blueviolet;
+}
